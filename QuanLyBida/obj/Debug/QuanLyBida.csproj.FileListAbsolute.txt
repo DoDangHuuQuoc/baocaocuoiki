@@ -1,0 +1,16 @@
+D:\Tệp giải nén ở đây\QuanLyBida\bin\Debug\Đồ án Wed.exe.config
+D:\Tệp giải nén ở đây\QuanLyBida\bin\Debug\Đồ án Wed.exe
+D:\Tệp giải nén ở đây\QuanLyBida\bin\Debug\Đồ án Wed.pdb
+D:\Tệp giải nén ở đây\QuanLyBida\obj\Debug\QuanLyBida.csproj.AssemblyReference.cache
+D:\Tệp giải nén ở đây\QuanLyBida\obj\Debug\Đồ_án_Wed.FormDangky.resources
+D:\Tệp giải nén ở đây\QuanLyBida\obj\Debug\Đồ_án_Wed.FormDangNhap.resources
+D:\Tệp giải nén ở đây\QuanLyBida\obj\Debug\Đồ_án_Wed.FormDoanhThu.resources
+D:\Tệp giải nén ở đây\QuanLyBida\obj\Debug\Đồ_án_Wed.FormMenu.resources
+D:\Tệp giải nén ở đây\QuanLyBida\obj\Debug\Đồ_án_Wed.FormPay.resources
+D:\Tệp giải nén ở đây\QuanLyBida\obj\Debug\Đồ_án_Wed.frmDatban.resources
+D:\Tệp giải nén ở đây\QuanLyBida\obj\Debug\Đồ_án_Wed.FormQuanLyBanBida.resources
+D:\Tệp giải nén ở đây\QuanLyBida\obj\Debug\Đồ_án_Wed.Properties.Resources.resources
+D:\Tệp giải nén ở đây\QuanLyBida\obj\Debug\QuanLyBida.csproj.GenerateResource.cache
+D:\Tệp giải nén ở đây\QuanLyBida\obj\Debug\QuanLyBida.csproj.CoreCompileInputs.cache
+D:\Tệp giải nén ở đây\QuanLyBida\obj\Debug\Đồ án Wed.exe
+D:\Tệp giải nén ở đây\QuanLyBida\obj\Debug\Đồ án Wed.pdb
